@@ -1,5 +1,8 @@
 class Solution {
     public int countPrimes(int n) {
+        if (n <= 2) {
+            return 0;
+        }
         boolean[] arr=new boolean[n];
         for(int i=0;i<n;i++){
             arr[i]=true;
