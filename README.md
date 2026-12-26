@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0238-product-of-array-except-self) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0507-perfect-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2235-add-two-integers](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/2235-add-two-integers) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Divide and Conquer
 |  |
@@ -269,5 +272,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 | [2413-smallest-even-multiple](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/2413-smallest-even-multiple) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
