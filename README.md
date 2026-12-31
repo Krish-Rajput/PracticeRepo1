@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0509-fibonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2235-add-two-integers](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/2413-smallest-even-multiple) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -289,4 +292,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
