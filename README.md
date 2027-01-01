@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0303-range-sum-query-immutable) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0645-set-mismatch) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -157,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0229-majority-element-ii) |
 | [0912-sort-an-array](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
@@ -240,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Krish-Rajput/PracticeRepo1/tree/master/0229-majority-element-ii) |
 ## Matrix
 |  |
 | ------- |
