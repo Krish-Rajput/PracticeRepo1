@@ -1,31 +1,33 @@
+import java.util.AbstractList;
 class Solution {
+    private List<List<Integer>> res;
     public List<List<Integer>> threeSum(int[] nums) {
-        Arrays.sort(nums);
-        List<List<Integer>> res=new ArrayList<>();
-        for(int i=0;i<nums.length-2;i++){
-            if(i>0&&nums[i]==nums[i-1]){
-                continue;
+        return new AbstractList<List<Integer>>() {
+            public List<Integer> get(int index) {
+                init();
+                return res.get(index);
             }
-            int left=i+1;
-            int right=nums.length-1;
-            while(left<right){
-                int sum=nums[left]+nums[right]+nums[i];
-                if(sum==0){
-                    res.add(Arrays.asList(nums[i],nums[left],nums[right]));
-                    left++;
-                    right--;
-                    while(nums[left]==nums[left-1]&&left<right){
-                        left++;
+            public int size() {
+                init();
+                return res.size();
+            }
+            private void init() {
+                if (res != null) return;
+                Arrays.sort(nums);
+                int l, r, sum;
+                Set<List<Integer>> tempRes = new HashSet<>();
+                for(int i = 0; i < nums.length - 2; ++i) {
+                    l = i + 1;
+                    r = nums.length - 1;
+                    while(l < r) {
+                        sum = nums[i] + nums[l] + nums[r];
+                        if (sum == 0) tempRes.add(Arrays.asList(nums[i], nums[l], nums[r]));
+                        if (sum < 0) ++l; else --r;
                     }
-                    while(nums[right]==nums[right+1]&&left<right){
-                        right--;
-                    }
-                }else if(sum<0){
-                    left++;
-                }else{
-                    right--;
                 }
+                res = new ArrayList<List<Integer>>(tempRes);
             }
-        }return res;
+            
+        };
     }
 }
